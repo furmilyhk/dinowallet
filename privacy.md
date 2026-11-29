@@ -1,10 +1,10 @@
 # Privacy Policy
 
-**DinoWallet 恐龍記帳** · last updated 23 November 2026
+**DinoWallet 恐龍記帳** · last updated 30 November 2026
 
 ## The short version
 
-DinoWallet does not collect your data. Your entries, receipts, balances and
+DinoWallet does not collect what you enter. Your entries, receipts, balances and
 attachments are stored on your iPhone or Android phone and, on iPhone, if you
 turn on iCloud, in your own private iCloud account. We have no way to read them.
 
@@ -13,9 +13,10 @@ sent to us unless you share a book or join a friend's. When you do, the book
 is encrypted on your phone before it leaves it, and our server keeps only the
 encrypted copy, which it cannot read. See "Sharing a book with friends" below.
 
-Apart from that, DinoWallet makes no network requests of its own. The only
-other network use is Apple's — iCloud sync if you leave it on, and App Store
-purchases.
+Apart from that, the iPhone app makes one small request of its own, once per
+install: whether it was downloaded from an Apple Ads advertisement (see "Apple
+Ads attribution" below). It carries nothing you enter. The only other network
+use is Apple's — iCloud sync if you leave it on, and App Store purchases.
 
 ## What stays on the device
 
@@ -76,7 +77,8 @@ We do not sell, analyse or advertise with this data.
 
 ## What we do receive
 
-Nothing you enter, apart from a shared book as described above. Two things
+Nothing you enter, apart from a shared book as described above, and on iPhone
+the one-time Apple Ads attribution described below. Two things
 happen outside the app and are handled by Apple, not by us:
 
 - **Purchases.** Membership is sold through the App Store. Apple tells the app
@@ -86,7 +88,36 @@ happen outside the app and are handled by Apple, not by us:
   developers in iOS Settings. Those come from Apple, are aggregated, and
   contain no ledger data.
 
-## Face ID
+## Apple Ads attribution (iPhone)
+
+The first time the iPhone app opens, it asks iOS for an Apple Ads attribution
+token and sends it once to our server, together with the App Store's
+identifiers for this installation and its purchases, and the date it was first
+downloaded. Our server passes the token to Apple, which answers whether this
+install came from an Apple Ads advertisement and, if so, which campaign and
+keyword. We keep that answer with those identifiers so we can tell which
+memberships came from advertising and which did not.
+
+- **What is sent:** the attribution token, the App Store transaction
+  identifier of this installation, a random purchase identifier made by the app
+  on your phone, and the first download date. No name, email, phone number,
+  location, contacts, or anything you enter in DinoWallet.
+- **What it is not:** it is not tracking. We do not use the advertising
+  identifier (IDFA), we do not combine it with data from other companies' apps
+  or websites, and we do not share or sell it. Apple does not treat this kind of
+  attribution as tracking, so DinoWallet never asks for permission to track.
+- **Your choice:** if Personalised Ads is turned off in Settings › Privacy &
+  Security › Apple Advertising, Apple returns no campaign details.
+- **Keeping it:** the record is kept for as long as we need to measure our
+  advertising, and you can ask us to delete it at the contact address below.
+
+## Face ID and passcode
+
+You can lock the app with Face ID (or Touch ID), or with a 4- or 6-digit
+passcode of the app's own. The passcode is kept only on your phone, as a salted
+one-way hash, never as the digits, and it is never sent anywhere. A hint you
+write for it stays on the phone too.
+
 
 The app lock is optional and off unless you turn it on. It uses Apple's
 LocalAuthentication, which means the app asks the system whether it is you and
@@ -99,8 +130,9 @@ which is why none is declared.
 
 ## Analytics and advertising
 
-There are none. No third-party analytics, no advertising identifiers, no
-trackers.
+No third-party analytics, no advertising identifier (IDFA), no trackers, and no
+ads in the app. The one measurement we make is the Apple Ads attribution
+described above.
 
 ## DinoWallet for Android
 
