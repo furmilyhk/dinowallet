@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**DinoWallet 恐龍記帳** · last updated 30 November 2026
+**DinoWallet 恐龍記帳** · last updated 15 December 2026
 
 ## The short version
 
@@ -114,9 +114,19 @@ Everything above about your books applies to the Android app, with these
 differences.
 
 - **What stays on your phone.** Your books, the receipts you scan, what you say
-  to voice entry, the dino meadow and your coins are stored only on your phone.
-  There is no account and no sign-in. Backups are files you choose to save
-  (JSON or CSV); where you keep them is up to you.
+  to voice entry, the dino meadow and your coins are stored on your phone. There
+  is no DinoWallet account or server sign-in. Local backups are files you choose
+  to save (JSON or CSV); where you keep them is up to you.
+- **Optional Google Drive backup.** If you turn on **Google Drive backup** in
+  **Settings ▸ Backup**, DinoWallet uses Google OAuth (`drive.file` permission)
+  only after you sign in and approve access. It uses that permission solely to
+  create a `DinoWallet Backups` folder in your own Google Drive, upload your
+  daily ledger backup files (`DinoWallet YYYY-MM-DD.json`), list those backup
+  files in the app, and download a backup you select to restore locally.
+  DinoWallet cannot view, read, modify or delete any other files in your Google
+  Drive, never sends your Drive data to our servers, and does not share it with
+  third parties. You can turn off auto-backup or tap **Disconnect Google Drive**
+  any time in **Backup** to revoke access on your device.
 - **Receipts and voice.** The page scanner and text reader are Google ML Kit
   components that run on the phone; the picture and text are not sent anywhere.
   Voice entry uses Android's on-device speech recognition only.
@@ -129,12 +139,12 @@ differences.
   notification, a text from a bank, or an email notice on the phone only, to
   write the entry. Nothing it reads is sent anywhere, and payment apps only
   are read unless you add others.
-- **Network.** The app uses the internet only for shared books, when you
-  choose them, and for Google Play purchases.
+- **Network.** The app uses the internet only for optional Google Drive backup
+  when connected, shared books when you choose them, and Google Play purchases.
 - **Permissions.** Camera (scanning), microphone (voice entry, only while you
   tap it), notification access (only if you turn on Automatic filing), and
-  internet access for shared books. No location, contacts or photo library
-  access.
+  internet access for optional Google Drive backup and shared books. No
+  location, contacts or photo library access.
 - **Advertising and tracking.** None.
 
 ## Children
@@ -145,7 +155,9 @@ DinoWallet is a household ledger and is not directed at children.
 
 Delete the app and the copy on that device goes. To remove what is in iCloud,
 delete the books inside the app first, or remove the app's data in
-Settings ▸ Apple Account ▸ iCloud ▸ Manage Storage.
+Settings ▸ Apple Account ▸ iCloud ▸ Manage Storage. On Android, if you used
+optional Google Drive backup, disconnect Google Drive in **Backup** and delete
+the `DinoWallet Backups` folder in your Google Drive.
 
 ## Changes
 
